@@ -1,0 +1,55 @@
+WF Companion — License
+
+Copyright (c) 2026 novicetinkerer. All rights reserved.
+
+WF Companion ("the Software") is free to download and use, but it is not open
+source. By installing or using the Software you agree to the following terms.
+
+1. Permission to use
+   You may install and use the Software on your own computers for your own
+   personal, non-commercial use.
+
+2. What you may not do
+   Without written permission from the copyright holder, you may not:
+   a. copy, redistribute, sell, rent, sublicense or otherwise share the Software
+      or its installer (point others to the official download page instead);
+   b. modify, decompile, disassemble or reverse engineer the Software, except
+      where the law of your country allows this despite this restriction;
+   c. remove or change any copyright or other notices in the Software;
+   d. use the Software, or anything derived from it, in a commercial product or
+      service.
+
+3. Third-party components
+   The Software includes open-source components (for example Tauri, React and
+   various Rust and JavaScript libraries). Each of them is provided under its own
+   license, and those licenses apply to those components only.
+
+4. Not affiliated
+   The Software is an unofficial fan-made tool. It is not affiliated with,
+   endorsed or sponsored by Digital Extremes Ltd. or warframe.market. Warframe
+   and its content are trademarks of Digital Extremes Ltd.
+
+5. Your own risk
+   The Software reads the Warframe game process (read only) and the game's log
+   file. No third-party tool can be guaranteed to be safe from anti-cheat
+   measures or the game's terms of service. You use the Software at your own
+   risk, including any risk to your game account.
+
+6. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+7. Limitation of liability
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER
+   DEALINGS IN THE SOFTWARE, INCLUDING LOSS OF DATA OR OF A GAME ACCOUNT.
+
+8. Ending
+   These terms end automatically if you break them; you must then stop using and
+   delete the Software.
+
+Versions 0.9.0 to 0.10.0 were published under the GNU General Public License,
+version 3 or later; copies of those versions you already have remain under that
+license. These terms apply from version 0.10.1 on.
