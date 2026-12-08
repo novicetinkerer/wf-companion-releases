@@ -44,6 +44,6 @@ Requirements for the relic overlay: Warframe in **Borderless Windowed**, and the
 
 ## License
 
-© 2026 novicetinkerer. Free for personal use; all rights reserved (see [LICENSE](LICENSE)). Please share this page rather than the installer. Versions 0.9.0–0.10.0 were published under the GPL-3.0 and their source code stays attached to those releases.
+© 2026 novicetinkerer. Free for personal use; all rights reserved (see [LICENSE](LICENSE)). Please share this page rather than the installer.
 
 Not affiliated with Digital Extremes or warframe.market. Warframe and its content are trademarks of Digital Extremes Ltd. Data: warframe.market, Digital Extremes public export, WFCD, warframe-public-export-plus, drops.warframestat.us.
